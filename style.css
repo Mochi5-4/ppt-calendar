@@ -1,0 +1,39 @@
+
+body {
+  font-family: sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f9f9f9;
+  color: #333;
+}
+header {
+  background: #ff8fa3;
+  padding: 1em;
+  color: white;
+  text-align: center;
+}
+.upload-area {
+  padding: 1em;
+  background: #fff0f5;
+}
+.calendar {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 5px;
+  padding: 1em;
+}
+.calendar div {
+  background: #fff;
+  border: 1px solid #ccc;
+  height: 60px;
+  text-align: center;
+  padding-top: 10px;
+  cursor: pointer;
+}
+.daily-panel {
+  padding: 1em;
+}
+.dark-mode {
+  background: #222;
+  color: #eee;
+}

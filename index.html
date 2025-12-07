@@ -1,0 +1,33 @@
+
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PPT课件日历</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>PPT课件日历</h1>
+    <button onclick="toggleTheme()">切换主题</button>
+  </header>
+
+  <div class="upload-area">
+    <label>上传课程表（手动输入科目）：</label>
+    <input type="text" id="subject-input" placeholder="如：现代汉语" />
+    <button onclick="addSubject()">添加科目</button>
+    <ul id="subject-list"></ul>
+  </div>
+
+  <div class="calendar" id="calendar"></div>
+
+  <div class="daily-panel" id="daily-panel" style="display:none;">
+    <h2 id="selected-date-title"></h2>
+    <div id="course-list"></div>
+    <button onclick="closePanel()">返回日历</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
